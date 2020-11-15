@@ -10,6 +10,11 @@
 - Filtering for IP
 - Filtering for HTTP
 
+#### Testing in Java with URL from Kai
+- Using base URL from Kai
+- Adding API endings
+- Creating POST requests in test branch
+
 ## Results
 #### Website
 - Response code 400
@@ -22,3 +27,8 @@
 
 #### Wireshark
 - Nothing found
+
+#### Tests in Java with URL from Kai
+- Difficult to put POST request together
+- Response code 200
+  - Successful login
