@@ -14,6 +14,7 @@
 - Using base URL from Kai
 - Adding API endings
 - Creating POST requests in test branch
+- Printing responses in console
 
 ## Results
 #### Website
@@ -32,3 +33,9 @@
 - Difficult to put POST request together
 - Response code 200
   - Successful login
+  - Contains multiple parts
+    - TTL
+    - access token
+    - user id
+    - token type
+- Due to the painful json format, we might need to use a parser
