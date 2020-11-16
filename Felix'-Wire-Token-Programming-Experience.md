@@ -4,3 +4,6 @@
 - Saving user id and bearer token in storage class
 - Saving time when bearer token expires
 - Merged Test branch from Kai to fWireTokens
+- Simplified cookie parser from Kai with splitting string
+  - [This website](https://stackoverflow.com/questions/3481828/how-to-split-a-string-in-java) was very helpful
+- Moved the refresh method to the updater class since it will be used there in the future
