@@ -13,11 +13,27 @@
 #### Website
 **/conversations**
 - Not more than 500 conversations are returned
+- Parameters
+  - size
+    - maximum number of conversations to return
+  - start
+    - id to start from
+    - might be useful to display more than 500 conversations with multiple requests
+  - ids
+    - not more than 32 per request
 - Response codes
   - 200: All good
+  - 401: Authorization required
+- Returns html by default
 **/conversations/ids**
 - Not more than 1000 IDs are returned
+- Parameters
+  - size
+    - maximum number of IDs to return
+  - start
 - Response codes
   - 200: All good
+  - 401: Authorization required
+- Returns html by default
 
 #### Tests in Java
