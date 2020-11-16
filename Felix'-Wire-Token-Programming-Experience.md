@@ -2,3 +2,4 @@
 - Removed the resource directory because tokens will be stored somewhere else
 - Started using the JSONParser for reading the HTTP response body
 - Saving user id and bearer token in storage class
+- Saving time when bearer token expires
