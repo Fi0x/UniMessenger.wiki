@@ -14,3 +14,7 @@
 ### Data storage
 #### Programming
 - [Writing to file Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Data-Storage-Programming-Experience)
+
+### Conversations
+#### API tests
+- [Conversation Analysis Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Tests)
