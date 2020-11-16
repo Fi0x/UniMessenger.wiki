@@ -1,11 +1,11 @@
 - Started with the general [structure of the project](https://github.com/Fi0x/SysAdmin/commit/03b916ca86ea7344bb9faf53ede92a75d3395f0a)
-- Implemented sending of [HTTP POST requests](MISSING) since Wire login requires POST
-- Added [HTTP PUT requests](MISSING) because they will be needed in the future
-- Added [final Strings](MISSING) to store the [URL](https://prod-nginz-https.wire.com) of the Wire API
-- Added [automatic login](MISSING) for faster testing
-- Added a [class](MISSING) to put together the HTTP requests
+- Implemented sending of [HTTP POST requests](https://github.com/Fi0x/SysAdmin/commit/14e68edfdaa11fc019e3dbe46a5da5f2a251d9b1) since Wire login requires POST
+- Added [HTTP PUT requests](https://github.com/Fi0x/SysAdmin/commit/14e68edfdaa11fc019e3dbe46a5da5f2a251d9b1) because they will be needed in the future
+- Added [final Strings](https://github.com/Fi0x/SysAdmin/commit/14e68edfdaa11fc019e3dbe46a5da5f2a251d9b1) to store the [URL](https://prod-nginz-https.wire.com) of the Wire API
+- Added [automatic login](https://github.com/Fi0x/SysAdmin/commit/14e68edfdaa11fc019e3dbe46a5da5f2a251d9b1) for faster testing
+- Added a [class](https://github.com/Fi0x/SysAdmin/commit/14e68edfdaa11fc019e3dbe46a5da5f2a251d9b1) to put together the HTTP requests
 - Verified if login was successful
   - Requires a response code 200
-- For easier building of json Strings, I [created the StringBuilder class](MISSING)
-- Wire has a persistent option for the login which I [added](MISSING)
+- For easier building of json Strings, I [created the StringBuilder class](https://github.com/Fi0x/SysAdmin/commit/14e68edfdaa11fc019e3dbe46a5da5f2a251d9b1)
+- Wire has a persistent option for the login which I [added](https://github.com/Fi0x/SysAdmin/commit/14e68edfdaa11fc019e3dbe46a5da5f2a251d9b1)
   - User is asked if he wants to stay logged in
