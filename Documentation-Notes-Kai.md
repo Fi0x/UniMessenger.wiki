@@ -14,3 +14,9 @@ Cant send reset request on the test page
 
 Chrome http request log -> Logged something were trying now https://prod-nginz-https.wire.com/login?persist=false
 
+Cookie for long term login, token for short term stuff trying that out
+
+Catching the coocie from the header in MenuWireLogin and getting the important value with a Parser
+
+
+
