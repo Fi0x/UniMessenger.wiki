@@ -18,5 +18,3 @@ Cookie for long term login, token for short term stuff trying that out
 
 Catching the coocie from the header in MenuWireLogin and getting the important value with a Parser
 
-
-
