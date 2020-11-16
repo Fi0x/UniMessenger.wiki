@@ -15,7 +15,7 @@
 - Bearer tokens
   - Valid for 15 minutes
   - Used for all functions
-- User tokens
+- User tokens (Persistent cookies? -kai)
   - Valid for a few months
   - Only usable to get new bearer tokens
 
