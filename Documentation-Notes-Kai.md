@@ -20,3 +20,4 @@ Catching the coocie from the header in MenuWireLogin and getting the important v
 
 /access has always only the cookie as a body and gives the old token as a request parameter (in the request "link")
 
+Header for data not body?!
