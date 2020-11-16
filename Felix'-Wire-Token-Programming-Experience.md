@@ -7,3 +7,4 @@
 - Simplified cookie parser from Kai with splitting string
   - [This website](https://stackoverflow.com/questions/3481828/how-to-split-a-string-in-java) was very helpful
 - Moved the refresh method to the updater class since it will be used there in the future
+- Had to save the bearer token in a file as well to enable update thread to reconnect when program starts
