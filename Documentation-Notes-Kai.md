@@ -23,3 +23,5 @@ Catching the coocie from the header in MenuWireLogin and getting the important v
 Header for data not body?!
 
 Data is in the header zuid is part of the cookie
+
+Bearer has to be written befor the token?
