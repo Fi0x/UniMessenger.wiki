@@ -1,0 +1,4 @@
+- Added an [external library](http://www.java2s.com/Code/Jar/j/Downloadjsonsimple11jar.htm) for handling json data
+- Removed the resource directory because tokens will be stored somewhere else
+- Started using the JSONParser for reading the HTTP response body
+- Saving user id and bearer token in storage class
