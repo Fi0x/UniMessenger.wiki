@@ -8,7 +8,7 @@ Interface methodes grouped by the class that has to implement them
 
 ## Login 
 
-### API-Interface -> Logic
+### API-Interface -> Logic (fit into retrun values?)
 
 - Handle Loginsresponse
 - Handle Logoutresponse
@@ -20,7 +20,7 @@ Interface methodes grouped by the class that has to implement them
 
 ## Updater
 
-### API-Interface -> Logic
+### API-Interface -> Logic 
 
 - NewMessageHandler
 - ConnectionFailedHandler
