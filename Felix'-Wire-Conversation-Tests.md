@@ -28,6 +28,7 @@
 - Response codes
   - 200: All good
   - 401: Authorization required
+  - 406: Wrong accept header
 - Returns html by default
 **/conversations/ids**
 - Not more than 1000 IDs are returned
@@ -46,3 +47,6 @@
 - Adding the accessCookie as header doesn't change the result
 - Changing the accept header results in a html response body as well
   - Only HTML response body can be received
+- **Realized that I didn't send the bearer token in the previous requests**
+- Sending bearer token with text/html header returns 406
+- Sending application/json as accept header fixes the 406 error
