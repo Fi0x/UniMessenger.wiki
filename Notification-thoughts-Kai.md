@@ -1,3 +1,12 @@
 # Notification DOKU
 
 - Maybe the notification contains the message?
+
+Response code: 200
+Headers:java.net.http.HttpHeaders@3802a1c2 { {access-control-expose-headers=[Request-Id, Location], connection=[keep-alive], content-length=[673], content-type=[application/json], date=[Tue, 17 Nov 2020 18:19:31 GMT], request-id=[44bd680f93da1ff9df9aaa6e90c041de], server=[nginx], strict-transport-security=[max-age=31536000; includeSubDomains; preload], vary=[Accept-Encoding]} }
+Body: {"payload":[{"conversation":"12905427-01dd-4a98-8e5d-b75adc91b44e","time":"2020-11-17T14:53:23.691Z","data":{"text":
+"owABAaEAWCCVJN0qYamLSDqBmhopWrg0891lgd0oRiSlNPfYiR4y/QJY5QKkAAIBoQBYILmLwANkgjyyVJolH9UCF+9G1ja1MiW4OuMM9aZs0FqZAqEAoQBYII1Lb1wwzMdhpQCzpKM4gLopWvqzdyEgoLsJM1dIHxI4A6UAUOqNsgXZ/ise1zt9t1YPu1sBAgIAA6EAWCDYBKe1DeVamTqlVUNB96NlXldvxBTJmlPz2QMfggPfGgRYVb95NFnYaRXqBVOCwRa59HKbAV+vWCbpZ1E7XzxEg0QALdddRxQmuPJ4UI1Oxb20ppeacs8/xesn2kJKFtFIKJaO+4xIojbTQaZCCF51+5TkMVHpmNE="
+,"sender":"2b3f9a4f0d229f4c","recipient":"4c86bfd1b8b25d39"},
+"from":"12905427-01dd-4a98-8e5d-b75adc91b44e","type":"conversation.otr-message-add"}],"id":"a42dc393-28e4-11eb-8028-22000a69103a"}
+
+LIKE WTF ARE YOU??
