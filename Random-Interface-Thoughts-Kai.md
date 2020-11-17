@@ -3,22 +3,16 @@
 ## General
 
 Split in 2 groups, API-Interface -> Logic and Logic -> Api-Interface
+EDIT: Idea Dropped, only one directional access with return values are the option here. 
 Seperate interfaces for the directions
 Interface methodes grouped by the class that has to implement them
 
-## Login 
+## Login/out
 
-### API-Interface -> Logic (fit into retrun values?)
+Login
+Logout
 
-- Handle Loginsresponse
-- Handle Logoutresponse
-
-### Logic -> Api-Interface
-
-- Send login request to Server
-- Logout
-
-## Updater
+## Updater TODO edit
 
 ### API-Interface -> Logic 
 
@@ -31,7 +25,7 @@ Interface methodes grouped by the class that has to implement them
 - Check for new Messages (autonomously?)
 - Refresh access (autonomously?)
 
-## Comunications
+## Comunications TODO  EDIT
 
 ### API-Interface -> Logic
 
