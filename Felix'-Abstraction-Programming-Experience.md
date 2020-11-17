@@ -1,1 +1,2 @@
 - Created interfaces package and Login/out, Conversation and Message Interface
+- Created a class to store conversations and one to store chat participants
