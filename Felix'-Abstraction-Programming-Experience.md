@@ -2,3 +2,5 @@
 - Created a class to store conversations and one to store chat participants
 - Changed current menus to be more general so that all services can use the same menus
 - Added telegram options as placeholders
+- Added APIAccess class to get more general access to interfaces
+- Moved some methods to the interfaces
