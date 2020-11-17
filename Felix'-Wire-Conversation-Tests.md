@@ -7,7 +7,11 @@
 - Using our test account
 - Finding out what headers / bodies are required
 
-#### Testing in Java 
+#### Testing in Java
+- Sending GET request with empty body and accept text/html header
+- Adding ?access_token=[bearerToken] to the url
+- Adding cookie accessCookie header
+- Changing the html header to json
 
 ## Results
 #### Website
@@ -37,3 +41,8 @@
 - Returns html by default
 
 #### Tests in Java
+- Sending only the "accept html" header results in a 401 code
+- Adding the bearer token results in the same response
+- Adding the accessCookie as header doesn't change the result
+- Changing the accept header results in a html response body as well
+  - Only HTML response body can be received
