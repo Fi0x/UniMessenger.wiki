@@ -18,3 +18,6 @@
 ### Conversations
 #### API tests
 - [Conversation Analysis Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Tests)
+
+## Abstraction
+- [Programming Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Abstraction-Programming-Experience)
