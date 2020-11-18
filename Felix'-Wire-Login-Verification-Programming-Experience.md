@@ -6,3 +6,4 @@
   - Reading the timestamp now requires Integer parsing and creating a new timestamp
 - Implemented the missing verification methods in WireLogin class
 - Expiring time of bearer token is not read correctly from file
+  - Had to change Integer parsing to long parsing
