@@ -10,3 +10,5 @@ Body: {"payload":[{"conversation":"12905427-01dd-4a98-8e5d-b75adc91b44e","time":
 "from":"12905427-01dd-4a98-8e5d-b75adc91b44e","type":"conversation.otr-message-add"}],"id":"a42dc393-28e4-11eb-8028-22000a69103a"}
 
 LIKE WTF ARE YOU??
+
+"inspired" by the lithium bot api im taking te far guess that this is a byte stream that has to be utf8 encoded
