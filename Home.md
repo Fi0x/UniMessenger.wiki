@@ -20,7 +20,7 @@
 - [Conversation Analysis Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Tests)
 
 #### Programming
-- [Parsing and Storing Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Storing-Programming-Experience)
+- [Storing Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Storing-Programming-Experience)
 
 ### Chats
 #### Tests
