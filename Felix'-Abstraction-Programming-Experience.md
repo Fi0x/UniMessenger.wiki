@@ -4,3 +4,5 @@
 - Added telegram options as placeholders
 - Added APIAccess class to get more general access to interfaces
 - Moved some methods to the interfaces
+- Added login verifications to login interface
+- Used the interfaces for login verifications in the updater and user login
