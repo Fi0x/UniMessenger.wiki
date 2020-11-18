@@ -4,3 +4,4 @@
   - Writing a timestamp to json doesn't work
   - Changed method to write the String of the ms time from the timestamp to the json file
   - Reading the timestamp now requires Integer parsing and creating a new timestamp
+- Implemented the missing verification methods in WireLogin class
