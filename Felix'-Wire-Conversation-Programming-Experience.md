@@ -1,0 +1,4 @@
+- Creating general structure to request, receive and handle HTML conversation packet
+- Using the JSONParser library to read the body
+  - JSONArray to get a list with all conversations
+  - MAP to store content of a single conversation
