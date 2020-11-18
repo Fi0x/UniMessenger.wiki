@@ -1,4 +1,14 @@
 - Creating general structure to request, receive and handle HTML conversation packet
 - Using the JSONParser library to read the body
   - JSONArray to get a list with all conversations
-  - MAP to store content of a single conversation
+  - New JSONObject for each conversation
+    - Storing easy to access conversation data
+    - JSONObject for member:self
+      - Storing data
+    - JSONArray to get a list of all other members
+    - JSONObject for each member
+      - Storing data
+- Used multiple private methods for better overview
+- Storing conversations in WireStorage class
+- Had to remove enums for easier json -> variable conversion
+- Completed getAllConversationNames method to test if storage works
