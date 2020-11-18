@@ -12,3 +12,6 @@ Body: {"payload":[{"conversation":"12905427-01dd-4a98-8e5d-b75adc91b44e","time":
 LIKE WTF ARE YOU??
 
 "inspired" by the lithium bot api im taking te far guess that this is a byte stream that has to be utf8 encoded
+
+The Code is a end to end encoded Message that is encoded by the Wire Cryptobox found here https://github.com/wireapp/cryptobox
+Looking at that Project may help findding the Solutions.
