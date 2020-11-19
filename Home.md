@@ -28,6 +28,7 @@
 ### Chats
 #### Tests
 - [Notes Kai](https://github.com/Fi0x/SysAdmin/wiki/Notification-thoughts-Kai)
+- [Tests Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-Message-Tests)
 
 ## Abstraction
 - [Programming Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Abstraction-Programming-Experience)
