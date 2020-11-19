@@ -38,3 +38,8 @@
   - OtrClientMap: required
 
 #### Tests in Java
+- Sending request without any token
+  - 401: Authentication required
+  - HTML returned
+- Sending request with bearer token in url
+  - 400: invalid payload
