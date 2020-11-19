@@ -29,3 +29,5 @@ Cryptobox Is instanced with uuid as parameter.
 Looking at https://github.com/wireapp/cryptobox-jni Because its java
 
 Found another cryptobox because we hadn't enaugh already... ne jk this one is java and pc and the one were using!
+
+https://github.com/wireapp/cryptobox4j
