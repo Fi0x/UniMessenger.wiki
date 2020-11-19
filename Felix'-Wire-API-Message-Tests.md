@@ -1,0 +1,40 @@
+# Goal
+**Finding out how to send Wire messages correctly**
+
+# Procedure
+## Analysis of the Wire API
+#### Getting information from [this website](https://staging-nginz-https.zinfra.io/swagger-ui/)
+- 2 possible commands, only analyzing the conversations one
+  - broadcasts/otr/messages
+  - conversations/{cnv}/otr/messages
+
+#### Testing in Java
+
+## Results
+#### Website
+- Response codes:
+  - 200: Contains json body
+    - ClientMismatch
+    - UserClients
+  - 201: Message posted
+  - 401: Missing authorization
+  - 403: Sending client not known
+  - 404: Conversation not found
+  - 412: Missing clients
+- URL contains conversation id
+- Headers
+  - response content type: application/json
+  - accept: text/html
+- Body is json
+  - NewOtrMessage
+    - priority: optional
+    - reportMissing: optional
+    - data: optional
+    - push: optional
+    - sender: required
+    - trasient: optional
+    - recipients: required
+  - OtrRecipients: required
+  - OtrClientMap: required
+
+#### Tests in Java
