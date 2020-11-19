@@ -21,4 +21,5 @@ Cryptobox is availible unter the GNU GENERAL PUBLIC LICENSE V3 so hopefully usab
 Getting more Inspiration from the Helium and Xenon java wire clients
 
 https://github.com/wireapp/xenon
+
 https://github.com/wireapp/helium
