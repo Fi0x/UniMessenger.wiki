@@ -15,3 +15,7 @@ LIKE WTF ARE YOU??
 
 The Code is a end to end encoded Message that is encoded by the Wire Cryptobox found here https://github.com/wireapp/cryptobox
 Looking at that Project may help findding the Solutions.
+
+Apearently all other wire implementations are using the wire-native cryptobox to implement end to end encryption.
+
+Cryptobox is availible unter the GNU GENERAL PUBLIC LICENSE V3 so hopefully usable.
