@@ -17,3 +17,8 @@ Looking at that Project may help findding the Solutions.
 Apearently all other wire implementations are using the wire-native cryptobox to implement end to end encryption.
 
 Cryptobox is availible unter the GNU GENERAL PUBLIC LICENSE V3 so hopefully usable.
+
+Getting more Inspiration from the Helium and Xenon java wire clients
+
+https://github.com/wireapp/xenon
+https://github.com/wireapp/helium
