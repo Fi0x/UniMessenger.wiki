@@ -33,3 +33,5 @@ Found another cryptobox because we hadn't enaugh already... ne jk this one is ja
 https://github.com/wireapp/cryptobox4j
 
 The cryptobox requres sodium, a encryption library. its availible under https://doc.libsodium.org but it never worked for me
+
+Next thing would be to attempt the wireapp/cryptobox-c lib 
