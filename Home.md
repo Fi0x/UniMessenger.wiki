@@ -21,7 +21,9 @@
 - [Conversation Analysis Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Tests)
 
 #### Programming
-- [Storing Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Programming-Experience)
+- [Storing Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Programming-Experience#store-conversations)
+- [Listing Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Programming-Experience#listing-conversations)
+- [Selecting Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Conversation-Programming-Experience#selecting-a-conversation)
 
 ### Chats
 #### Tests
