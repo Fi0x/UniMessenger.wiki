@@ -23,3 +23,6 @@ Getting more Inspiration from the Helium and Xenon java wire clients
 https://github.com/wireapp/xenon
 
 https://github.com/wireapp/helium
+
+Cryptobox Is instanced with uuid as parameter.
+
