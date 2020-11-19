@@ -31,3 +31,5 @@ Looking at https://github.com/wireapp/cryptobox-jni Because its java
 Found another cryptobox because we hadn't enaugh already... ne jk this one is java and pc and the one were using!
 
 https://github.com/wireapp/cryptobox4j
+
+The cryptobox requres sodium, a encryption library. its availible under https://doc.libsodium.org but it never worked for me
