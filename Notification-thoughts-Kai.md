@@ -25,4 +25,3 @@ https://github.com/wireapp/xenon
 https://github.com/wireapp/helium
 
 Cryptobox Is instanced with uuid as parameter.
-
