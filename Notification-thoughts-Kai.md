@@ -26,4 +26,4 @@ https://github.com/wireapp/helium
 
 Cryptobox Is instanced with uuid as parameter.
 
-Looking at https://github.com/wireapp/cryptobox-jni/blob/develop/src/java/com/wire/cryptobox/CryptoBox.java Because its java
+Looking at https://github.com/wireapp/cryptobox-jni Because its java
