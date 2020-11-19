@@ -9,6 +9,7 @@
 ## Listing conversations
 - Using the Data interface to get a list of all conversation names
 - Printing all conversations
+- Changed the interface to return all ids instead of names, so I have to first get the name to a given ID
 
 ## Selecting a conversation
 - Changed the return value of the conversationNames method to an ArrayList instead of a String array for easier access
@@ -17,3 +18,4 @@
 - Check how many names are in the matching names list
 - If there are more than 1 or 0 matches, ask the user again which chat he would like
 - Save the selected name
+- Changed the interface to return ids instead of names, to it's easier to get the correct conversation
