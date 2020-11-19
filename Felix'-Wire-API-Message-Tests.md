@@ -43,3 +43,8 @@
   - HTML returned
 - Sending request with bearer token in url
   - 400: invalid payload
+- Sending request with bearer token in header
+  - 401: Authentication required
+- Using JSONParser to build a JSON String to send as body
+  - With no bearer token or bearer token in header: 401
+  - With bearer token in url and a non empty body: 400 + json body: invalid sender -> I'm keeping the bearer token in url
