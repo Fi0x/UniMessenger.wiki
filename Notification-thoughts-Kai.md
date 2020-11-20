@@ -35,3 +35,18 @@ https://github.com/wireapp/cryptobox4j
 The cryptobox requres sodium, a encryption library. its availible under https://doc.libsodium.org but it never worked for me
 
 Next thing would be to attempt the wireapp/cryptobox-c lib 
+
+After adding maven support, we tried adding the <repositories>
+  <repository>
+    <id>dkovacevic-cryptobox4j</id>
+    <url>https://packagecloud.io/dkovacevic/cryptobox4j/maven2</url>
+    <releases>
+      <enabled>true</enabled>
+    </releases>
+    <snapshots>
+      <enabled>true</enabled>
+    </snapshots>
+  </repository>
+</repositories> 
+
+hoping that it would add the required stuff by itself like sodium and the original cryptobox its derived from.
