@@ -48,3 +48,4 @@
 - Using JSONParser to build a JSON String to send as body
   - With no bearer token or bearer token in header: 401
   - With bearer token in url and a non empty body: 400 + json body: invalid sender -> I'm keeping the bearer token in url
+  - Using the access cookie or the bearer token leads to the same result as using the user id
