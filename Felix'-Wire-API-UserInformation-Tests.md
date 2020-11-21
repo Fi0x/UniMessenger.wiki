@@ -58,8 +58,8 @@
 
 ### Tests in Java
 #### GET /self
-Using a HTTP request without bearer token results in a 401 response code
-Using the bearer token in the url reslults in a 200 response code
+- Using a HTTP request without bearer token results in a 401 response code
+- Using the bearer token in the url reslults in a 200 response code
 - No special header
 - Body is a json format
   - email: String
@@ -79,3 +79,6 @@ Using the bearer token in the url reslults in a 200 response code
       - size: "complete"
       - key: Hex
       - type: "image"
+- Storing information in WireStorage class
+- Comparing IDs
+  - User ID from login and the one from this response are the same
