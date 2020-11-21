@@ -57,3 +57,25 @@
 - Returns a html body
 
 ### Tests in Java
+#### GET /self
+Using a HTTP request without bearer token results in a 401 response code
+Using the bearer token in the url reslults in a 200 response code
+- No special header
+- Body is a json format
+  - email: String
+  - handle: String
+  - locale: locale
+  - managed_by: "wire"
+  - accent_id: int
+  - picture: "[]"
+  - name: String
+  - id: Hex
+  - asets: Array
+    - ""
+      - size: "preview"
+      - key: Hex
+      - type: "image"
+    - ""
+      - size: "complete"
+      - key: Hex
+      - type: "image"
