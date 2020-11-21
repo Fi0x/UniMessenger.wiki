@@ -14,6 +14,7 @@
 
 ## Results
 ### Website
+**Each user has 1 userID, but has a clientID for each device**
 #### GET /self
 - Response codes
   - 200: Get your profile
