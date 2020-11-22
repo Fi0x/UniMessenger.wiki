@@ -12,3 +12,10 @@
   - Might help to find the own client id
 
 ## Programmed
+#### Tests: **userID != clientID**
+- Sent /clients GET request to receive all clientIDs
+- Used a clientID from the as sender in the //conversations/otr/messages POST request
+  - Response is still 400
+  - no more invalid clientID error for sender
+  - new Error: UUID.fromText failed for recipients
+    - need to add valid recipients
