@@ -9,6 +9,11 @@
 - PUT /self
 - GET /self/name
 - POST /users/handles
+- POST /users/prekeys: Given a map of user IDs to client IDs return a prekey for each one.
+  - Might help to connect to another user
+- GET /connections: Lists the connections to other users
+- GET /clients: Get a list of all registered clients
+  - Might help to find the own client id
 
 ### Testing in Java
 
