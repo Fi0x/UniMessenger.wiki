@@ -14,8 +14,15 @@
 - GET /connections: Lists the connections to other users
 - GET /clients: Get a list of all registered clients
   - Might help to find the own client id
+- GET /clients/{client}
 
 ### Testing in Java
+#### Tests
+- Compare cookie with 
+
+#### Commands
+- GET /self
+- GET /clients
 
 ## Results
 ### Website
@@ -62,6 +69,22 @@
   - handles (**required**): list of handles to check
 - Returns a html body
 
+#### GET /clients/{client}
+- Responses
+  - 200: Get all client information
+  - 401: Authorization required
+- Requires clientID in url
+- Returns json string with the following entries
+  - cookie
+  - time
+  - location (optional)
+  - address (optional)
+  - model (optional)
+  - id
+  - type
+  - class
+  - label (optional)
+
 ### Tests in Java
 #### GET /self
 - Using a HTTP request without bearer token results in a 401 response code
@@ -88,3 +111,21 @@
 - Storing information in WireStorage class
 - Comparing IDs
   - User ID from login and the one from this response are the same
+
+#### GET /clients
+- Bearer token required
+- Usual header
+- Body is json array. Each entry is structured as follows
+  - time: Timestamp
+  - location
+    - lat: float
+    - lon: float
+  - model: String
+  - id: Hex
+  - type: String
+  - class: String
+  - label: String
+- IDs are different from the userID
+
+#### GET /clients/{client}
+- 
