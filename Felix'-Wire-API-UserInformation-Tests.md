@@ -24,6 +24,7 @@
 #### Commands
 - GET /self
 - [GET /clients](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-clients)
+- [GET /clients/{client}](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-clientsclient-1)
 
 ## Results
 ### Website
