@@ -138,4 +138,4 @@
 - IDs are different from the userID
 
 #### GET /clients/{client}
-- 
+- This doesn't return a cookie
