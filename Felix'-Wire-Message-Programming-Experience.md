@@ -12,7 +12,7 @@
   - Might help to find the own client id
 
 ## Programmed
-#### Tests: **userID != clientID**
+#### Tests: **_userID != clientID_**
 - Sent /clients GET request to receive all clientIDs
 - Used a clientID from the as sender in the //conversations/otr/messages POST request
   - Response is still 400
