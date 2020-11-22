@@ -52,8 +52,7 @@
   - With no bearer token or bearer token in header: 401
   - With bearer token in url and a non empty body: 400 + json body: invalid sender -> I'm keeping the bearer token in url
   - Using the access cookie or the bearer token leads to the same result as using the user id
-#### Send /clients GET request
-- Used a clientID from as sender in the /conversations/otr/messages POST request
+- Used a clientID as sender
   - Response is still 400, but with other error message
   - new Error: UUID.fromText failed for recipients
     - need to add valid recipients
