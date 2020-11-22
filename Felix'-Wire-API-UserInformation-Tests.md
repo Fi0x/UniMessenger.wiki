@@ -15,6 +15,7 @@
 - GET /clients: Get a list of all registered clients
   - Might help to find the own client id
 - GET /clients/{client}
+- POST /clients: Registers a new client
 
 ### Testing in Java
 #### Tests
@@ -84,6 +85,15 @@
   - type
   - class
   - label (optional)
+
+#### POST /clients
+- Responses
+  - 200: Success
+  - 400: Prekey error
+  - 401: Authentication error
+  - 403: Too many clients
+- Requires json body
+- Returns json body
 
 ### Tests in Java
 #### GET /self
