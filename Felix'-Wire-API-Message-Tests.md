@@ -9,9 +9,11 @@
   - conversations/{cnv}/otr/messages
 
 #### Testing in Java
+- conversations/messages command
+- Send /clients to receive all clientIDs
 
 ## Results
-#### Website
+### Website
 - Response codes:
   - 200: Contains json body
     - ClientMismatch
@@ -37,7 +39,8 @@
   - OtrRecipients: required
   - OtrClientMap: required
 
-#### Tests in Java
+### Tests in Java
+#### Send /conversations/{cnv}/otr/messages
 - Sending request without any token
   - 401: Authentication required
   - HTML returned
@@ -49,3 +52,8 @@
   - With no bearer token or bearer token in header: 401
   - With bearer token in url and a non empty body: 400 + json body: invalid sender -> I'm keeping the bearer token in url
   - Using the access cookie or the bearer token leads to the same result as using the user id
+#### Send /clients GET request
+- Used a clientID from as sender in the /conversations/otr/messages POST request
+  - Response is still 400, but with other error message
+  - new Error: UUID.fromText failed for recipients
+    - need to add valid recipients
