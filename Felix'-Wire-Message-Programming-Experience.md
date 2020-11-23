@@ -30,3 +30,5 @@
   - Clients of own user are also required
 - With all clients added response code is 201
 - Removed own client as recipient to fix a small warning
+
+#### Encrypt messages
