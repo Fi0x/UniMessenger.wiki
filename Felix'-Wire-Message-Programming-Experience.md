@@ -9,8 +9,8 @@
 ### Required data
 #### Client ID
 - Client IDs can be obtained by using the GET /clients request, which returns a list of all clients
-- The GET /clients/{client} request returns information about a single client. This contains a cookie associated with the client
-- The cookie can be compared with the stored cookie
+- The GET /clients/{client} request returns information about a single client. _This contains a cookie associated with the client_
+- _The cookie can be compared with the stored cookie_ **The cookie is not returned! At least not for other clients**
 - The POST /clients request can be used to register a new client that is not in the client list
 
 ### Implemented
