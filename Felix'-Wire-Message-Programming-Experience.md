@@ -17,3 +17,5 @@
 #### Client ID
 - When user profile is loaded, the getClientID method is called
 - All clients are requested and the id of each one is saved in an array
+- For each client id the /clients/{client} operation is requested
+- Added the registerClient method to add a new client
