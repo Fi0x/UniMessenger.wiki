@@ -25,7 +25,7 @@
 - [GET /self](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-self-1)
 - [GET /clients](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-clients)
 - [GET /clients/{client}](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-clientsclient-1)
-- POST /clients
+- [POST /clients](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#post-clients-1)
 
 ## Results
 ### Website
