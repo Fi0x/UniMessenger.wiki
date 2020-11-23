@@ -5,17 +5,17 @@
 ## Analysis of the Wire API
 ### Getting information from [this website](https://staging-nginz-https.zinfra.io/swagger-ui/)
 #### Useful commands
-- GET /self
-- PUT /self
-- GET /self/name
-- POST /users/handles
+- [GET /self](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-self)
+- [PUT /self](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#put-self)
+- [GET /self/name](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-selfname)
+- [POST /users/handles](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#post-usershandles)
 - POST /users/prekeys: Given a map of user IDs to client IDs return a prekey for each one.
   - Might help to connect to another user
 - GET /connections: Lists the connections to other users
 - GET /clients: Get a list of all registered clients
   - Might help to find the own client id
-- GET /clients/{client}
-- POST /clients: Registers a new client
+- [GET /clients/{client}](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-clientsclient)
+- [POST /clients](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#post-clients): Registers a new client
 
 ### Testing in Java
 #### Tests
