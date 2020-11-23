@@ -25,6 +25,7 @@
 - [GET /self](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-self-1)
 - [GET /clients](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-clients)
 - [GET /clients/{client}](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-clientsclient-1)
+- POST /clients
 
 ## Results
 ### Website
@@ -140,3 +141,6 @@
 
 #### GET /clients/{client}
 - This doesn't return a cookie
+
+#### POST /clients
+- Needs a valid prekey to register a client
