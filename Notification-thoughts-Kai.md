@@ -50,3 +50,7 @@ After adding maven support, we tried adding the <repositories>
 </repositories> 
 
 hoping that it would add the required stuff by itself like sodium and the original cryptobox its derived from.
+
+## Funny Idea
+
+Create a custom client that can communicate with other custom clients but not with any other wire clients
