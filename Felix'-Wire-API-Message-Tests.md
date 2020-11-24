@@ -36,8 +36,11 @@
     - sender: required
     - trasient: optional
     - recipients: required
-  - OtrRecipients: required
-  - OtrClientMap: required
+      - "userID": at least 1 required
+        - "clientID": "OTR Content" - at least 1 required
+- Need to find out where to put the message
+  - OTR Content
+  - data
 
 ### Tests in Java
 #### Send /conversations/{cnv}/otr/messages
@@ -56,3 +59,6 @@
   - Response is still 400, but with other error message
   - new Error: UUID.fromText failed for recipients
     - need to add valid recipients
+- Used correct format for recipients
+  - Response is 201
+  - Can't receive the message since it's not encrypted correctly
