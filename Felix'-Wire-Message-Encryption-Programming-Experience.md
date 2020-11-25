@@ -2,3 +2,5 @@
 - Using the Cryptobox to encrypt the messages to send
 - Sending an encrypted message results in a 204 error on the recipients end
   - Device ID of the sender changed
+  - Maybe we store the wrong client ID?
+- Implementing the function to remove all clients of an account
