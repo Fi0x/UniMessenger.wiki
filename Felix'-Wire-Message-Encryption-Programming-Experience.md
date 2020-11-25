@@ -1,1 +1,4 @@
+- Sending an unencrypted message results in a 999 error on the recipients end
 - Using the Cryptobox to encrypt the messages to send
+- Sending an encrypted message results in a 204 error on the recipients end
+  - Device ID of the sender changed
