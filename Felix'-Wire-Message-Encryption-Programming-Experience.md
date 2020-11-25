@@ -10,6 +10,6 @@
   - Result: success
   - Web-Client: displays correct message
   - Web-Client Felix: displays correct message
-  - Web-Client Kai: Still the same error
+  - Web-Client Kai: displays correct message
   - Phone Kai: Still crash
   - Phone Felix: doesn't receive messages since a few days
