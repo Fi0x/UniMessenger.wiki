@@ -4,3 +4,4 @@
   - Device ID of the sender changed
   - Maybe we store the wrong client ID?
 - Need to implement the function to remove all clients of an account
+- Encountered the problem that the java HttpClient doesn't support DELETE
