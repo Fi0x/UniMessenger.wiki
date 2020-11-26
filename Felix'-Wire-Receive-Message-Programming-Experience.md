@@ -7,7 +7,7 @@ Keys and in which payload types they occur:
 - Type
   - always
 - Client
-  - user.client-add
+  - user.client-add _unimportant_
   - user.client-remove
 - Data
   - conversation.otr-message-add
