@@ -1,36 +1,45 @@
 - Used the last-notification response that kai got
 - Need to use /notifications
 
-### Tests
-#### Finding out what can be in the payload of a notification
-Keys and in which payload types they occur:
+## Tests
+### Finding out what can be in the payload of a notification
+#### Keys and in which payload types they occur:
 - Type
   - always
 - Client
   - _user.client-add_
-  - user.client-remove
+  - _user.client-remove_
 - Data
-  - conversation.otr-message-add
-  - conversation.member-join
-  - conversation.create
+  - _conversation.otr-message-add_
+  - _conversation.member-join_
+  - _conversation.create_
 - From
-  - conversation.otr-message-add
-  - conversation.member-join
-  - conversation.create
+  - _conversation.otr-message-add_
+  - _conversation.member-join_
+  - _conversation.create_
 - Time
-  - onversation.otr-message-add
-  - conversation.member-join
-  - conversation.create
+  - _onversation.otr-message-add_
+  - _conversation.member-join_
+  - _conversation.create_
 - Conversation
-  - conversation.otr-message-add
-  - conversation.member-join
-  - conversation.create
+  - _conversation.otr-message-add_
+  - _conversation.member-join_
+  - _conversation.create_
 - Connection
-  - user.connection
+  - _user.connection_
 - User
-  - user.connection
-  - user.activate
+  - _user.connection_
+  - _user.activate_
 - Value
-  - user.properties-set
+  - _user.properties-set_
 - Key
-  - user.properties-set
+  - _user.properties-set_
+
+#### Important payloads
+- user.connection
+  - contains name of conversation-partner
+  - Only for contact requests
+- user.properties-set
+  - has something to do with calls
+- conversation.otr-message-add
+  - Normal message
