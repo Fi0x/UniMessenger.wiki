@@ -7,30 +7,30 @@ Keys and in which payload types they occur:
 - Type
   - always
 - Client
-  - [x] user.client-add
-  - [ ] user.client-remove
+  - _user.client-add_
+  - user.client-remove
 - Data
-  - [ ] conversation.otr-message-add
-  - [ ] conversation.member-join
-  - [ ] conversation.create
+  - conversation.otr-message-add
+  - conversation.member-join
+  - conversation.create
 - From
-  - [ ] conversation.otr-message-add
-  - [ ] conversation.member-join
-  - [ ] conversation.create
+  - conversation.otr-message-add
+  - conversation.member-join
+  - conversation.create
 - Time
-  - [ ] conversation.otr-message-add
-  - [ ] conversation.member-join
-  - [ ] conversation.create
+  - onversation.otr-message-add
+  - conversation.member-join
+  - conversation.create
 - Conversation
-  - [ ] conversation.otr-message-add
-  - [ ] conversation.member-join
-  - [ ] conversation.create
+  - conversation.otr-message-add
+  - conversation.member-join
+  - conversation.create
 - Connection
-  - [ ] user.connection
+  - user.connection
 - User
-  - [ ] user.connection
-  - [ ] user.activate
+  - user.connection
+  - user.activate
 - Value
-  - [ ] user.properties-set
+  - user.properties-set
 - Key
-  - [ ] user.properties-set
+  - user.properties-set
