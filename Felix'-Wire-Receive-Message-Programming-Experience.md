@@ -8,6 +8,7 @@
 - Stored the time of the notification in a timestamp and compared it with the timestamp of the last notification
   - Notification is old -> ignore
   - Notification is new -> decrypt
+- Message doesn't get stored currently
 
 ## Tests
 ### Finding out what can be in the payload of a notification
