@@ -5,6 +5,9 @@
   - Can't decrypt the same message twice
   - Need to use since to get only new notifications
 - Added the ?client= specification to the url to only get notifications for the own client
+- Stored the time of the notification in a timestamp and compared it with the timestamp of the last notification
+  - Notification is old -> ignore
+  - Notification is new -> decrypt
 
 ## Tests
 ### Finding out what can be in the payload of a notification
