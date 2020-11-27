@@ -1,6 +1,10 @@
 - Used the last-notification response that kai got
 - Need to use /notifications
 - With the keys I got from the tests I only select notifications that are messages
+- Decrypting all notifications gives an error: DuplicateMessage
+  - Can't decrypt the same message twice
+  - Need to use since to get only new notifications
+- Added the ?client= specification to the url to only get notifications for the own client
 
 ## Tests
 ### Finding out what can be in the payload of a notification
@@ -44,3 +48,5 @@
   - has something to do with calls
 - conversation.otr-message-add
   - Normal message
+
+### Find out how to use ?since= in notification requests
