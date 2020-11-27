@@ -1,5 +1,6 @@
 - Used the last-notification response that kai got
 - Need to use /notifications
+- With the keys I got from the tests I only select notifications that are messages
 
 ## Tests
 ### Finding out what can be in the payload of a notification
