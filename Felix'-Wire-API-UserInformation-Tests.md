@@ -1,5 +1,5 @@
 # Goal
-**Finding out how to send Wire messages correctly**
+**Getting the required information to send messages correctly**
 
 # Procedure
 ## Analysis of the Wire API
