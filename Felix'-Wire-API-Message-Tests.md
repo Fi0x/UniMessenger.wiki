@@ -4,9 +4,11 @@
 # Procedure
 ## Analysis of the Wire API
 #### Getting information from [this website](https://staging-nginz-https.zinfra.io/swagger-ui/)
-- 2 possible commands, only analyzing the conversations one
-  - broadcasts/otr/messages
-  - conversations/{cnv}/otr/messages
+Commands that seem useful
+- broadcasts/otr/messages
+- conversations/{cnv}/otr/messages
+
+Since we only want to send messages in a single conversation, we only analyzed the second command
 
 #### Testing in Java
 - conversations/messages command
