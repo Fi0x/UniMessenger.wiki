@@ -32,6 +32,7 @@ Using out test account did not work correctly since the webiste does not use the
   - 401: Authorization required
   - 406: Wrong accept header
 - Returns html by default
+
 **/conversations/ids**
 - Not more than 1000 IDs are returned
 - Parameters
