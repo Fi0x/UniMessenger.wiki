@@ -21,6 +21,7 @@ Information was obtained by going through the list of operations and writing dow
 ### Testing in Java
 #### Tests
 - Compare stored cookie with cookies from HTTP responses
+- Results were obtained by sending a HTTP request to the server and analyzing the answers
 
 #### List of commands that were analyzed
 - [GET /self](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-self-1)
