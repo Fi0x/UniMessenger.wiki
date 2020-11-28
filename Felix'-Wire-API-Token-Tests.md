@@ -40,7 +40,7 @@
     - preload
   - vary
     - Accept-Encoding
-- Body
+- Body (information that needs to be stored)
   - Bearer token
   - User ID
   - Valid time
