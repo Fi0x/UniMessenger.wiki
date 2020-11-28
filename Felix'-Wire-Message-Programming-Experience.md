@@ -44,24 +44,24 @@
 ## Tests
 ### Finding out what can be in the payload of a notification to filter for messages
 In each payload is a type, which can be used to identify the event of the notification
-#### Types with the keys they contain
+#### Notification types with the keys they contain
 - user.client-add
   - client
 - user.client-remove
   - client
-- user.properties-set
+- user.properties-set: for calls
   - value
   - key
-- user.connection
+- user.connection: contact request
   - connection
   - user
 - user.activate
   - user
-- conversation.otr-message-add
-  - data
-  - from
-  - time
-  - conversation
+- **conversation.otr-message-add: normal message**
+  - **data**
+  - **from**
+  - **time**
+  - **conversation**
 - conversation.member-join
   - data
   - from
@@ -73,43 +73,22 @@ In each payload is a type, which can be used to identify the event of the notifi
   - time
   - conversation
 
-#### Important payloads
-- user.connection
-  - contains name of conversation-partner
-  - Only for contact requests
-- user.properties-set
-  - has something to do with calls
-- conversation.otr-message-add
-  - Normal message
-
 ### Find out how to use ?since= in notification requests
+Without the since parameter in the url, the notifications that are in the response contain duplicates which lead to errors in the cryptobox. To avoid these duplicates, the since parameter needs to be set to the last notification a client received. Currently I do not know in which format the value has to be.
 
 ## Programmed
-- Used the last-notification response that kai got
-- Need to use /notifications to get all notifications
-- With the keys I got from the tests, I only select notifications that are messages
+- Using /notifications to get all notifications from a user
+- To reduce the amount of notifications I receive, I filter for our client with the client parameter in the url
+- With the event types I got from the tests, I only select notifications that are messages. This must be done in code, because there is no option for this in the request
 - Decrypting all notifications gives an error: DuplicateMessage
-  - Can't decrypt the same message twice
-  - Need to use since to get only new notifications and no duplicates
-- Added the ?client= specification to the url to only get notifications for the own client
-- Stored the time of the notification in a timestamp and compared it with the timestamp of the last notification
-  - Notification is old -> ignore
-  - Notification is new -> decrypt
-- Message doesn't get stored currently
+  - The cryptobox can decrypt a message only once
+  - With the since parameter this would not happen any more
+- To avoid duplicate messages, I stored the time of the received notification in a timestamp and compared it with the timestamp of the last notification. If the received notification is older than the last one, it will be ignored. This will be replaced with the since parameter for the url.
+- The decrypted messages need to be stored on the disk, because they can never be decrypted again. If the account is only temporary, this will not happen. For persistent accounts the message needst to be stored encrypted with a different method. Currently messages are not stored at all.
+- The stored messages need to be viewed when the user selects a chat. Currently this is not implemented and instead all messages get displayed when the notifications are received
 
 # Message encryption
-- Sending an unencrypted message results in a 999 error on the recipients end
-- Using the Cryptobox to encrypt the messages to send
-- Sending an encrypted message results in a 204 error on the recipients end
-  - Device ID of the sender changed
-  - Maybe we store the wrong client ID?
-- Need to implement the function to remove all clients of an account
-- Encountered the problem that the java HttpClient doesn't support DELETE
-- Deleted clients manually
-- Sending a message now has the following outcome
-  - Result: success
-  - Web-Client: displays correct message
-  - Web-Client Felix: displays correct message
-  - Web-Client Kai: displays correct message
-  - Phone Kai: Still crash
-  - Phone Felix: doesn't receive messages since a few days
+- Sending an unencrypted message results in a 999 error on the recipients end. This means that the message could not be decrypted
+- Sending an encrypted message results in a 204 error on the recipients end. This means that the device ID of the sender has changed. After deleting all stored data, removing all stored clients for our user and registering the client again, the message encryption works and the recipients receive the correct message
+  - There are still stome errors on the Wire ios- and android-versions
+- Removing clients currently needs to be done via another client like the Wire web-version. Implementing a function to delete clients with our program might be difficult, because javas HTTPClient does not support the DELETE request
