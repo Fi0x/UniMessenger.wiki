@@ -6,7 +6,7 @@
 #### Getting information from [this website](https://staging-nginz-https.zinfra.io/swagger-ui/)
 Commands that seem useful
 - broadcasts/otr/messages
-- conversations/{cnv}/otr/messages
+- [conversations/{cnv}/otr/messages](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-Message-Tests#website)
 
 Since we only want to send messages in a single conversation, we only analyzed the second command
 
