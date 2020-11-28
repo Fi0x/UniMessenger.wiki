@@ -5,7 +5,7 @@
 ## Analysis of the Wire API
 #### Testing the function on [this website](https://staging-nginz-https.zinfra.io/swagger-ui/)
 - Using our test account to send requests that require authentication
-- Finding out what headers / bodies are required
+- Finding out what headers / bodies are required to get a useful response
 
 #### Testing in Java
 - Sending GET request with empty body and accept text/html header
