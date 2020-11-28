@@ -31,6 +31,7 @@
 
 #### Programming
 - [Send messages Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Send-Message-Programming-Experience)
+- [Cryptobox Kai](https://github.com/Fi0x/SysAdmin/wiki/Odyssee-of-getting-the-Cryptobox-working)
 - [Encrypt messages Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Message-Encryption-Programming-Experience)
 - [Receive messages Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Receive-Message-Programming-Experience)
 
