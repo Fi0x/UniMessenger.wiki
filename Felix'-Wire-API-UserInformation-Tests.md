@@ -19,7 +19,7 @@
 
 ### Testing in Java
 #### Tests
-- Compare cookie with 
+- Compare stored cookie with cookies from HTTP responses
 
 #### Commands
 - [GET /self](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-self-1)
