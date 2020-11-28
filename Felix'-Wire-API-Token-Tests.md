@@ -6,18 +6,17 @@
 #### Reading [this](https://docs.wire.com/understand/api-client-perspective/authentication.html) documentation
 
 #### Testing in Java with Test account
-- Using my test account
-- Creating POST login requests
-- Printing response header and body in console
+- Using my test account to send POST login requests
+- Printing response header and body in console to see if I built the request correctly and what usable information is returned
 
 ## Results
-#### Website
+#### Information about tokens from the documentation
 - Bearer tokens
-  - Valid for 15 minutes
-  - Used for all functions
-- User tokens (Persistent cookies? -kai)
-  - Valid for a few months
-  - Only usable to get new bearer tokens
+  - They are valid for 15 minutes
+  - Should be used for all functions that require authentication
+- User tokens / cookies
+  - They are valid for a few months
+  - They should only used to get new bearer tokens
 
 #### Tests in Java
 - Header
