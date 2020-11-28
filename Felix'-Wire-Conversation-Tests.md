@@ -15,6 +15,8 @@
 
 ## Results
 #### Website
+Using out test account did not work correctly since the webiste does not use the correct wire API url
+
 **/conversations**
 - Not more than 500 conversations are returned
 - Parameters
