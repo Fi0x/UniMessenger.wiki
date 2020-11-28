@@ -4,7 +4,7 @@
 # Procedure
 ## Analysis of the Wire API
 ### Getting information from [this website](https://staging-nginz-https.zinfra.io/swagger-ui/)
-#### Useful commands
+#### Commands that might be analyzed further
 - [GET /self](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-self)
 - [PUT /self](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#put-self)
 - [GET /self/name](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-selfname)
