@@ -142,7 +142,7 @@ Information was obtained by going through the list of operations and writing dow
 - IDs are different from the userID
 
 #### GET /clients/{client}
-- This doesn't return a cookie
+- This doesn't return a cookie, which makes this request useless for our goal
 
 #### POST /clients
-- Needs a valid prekey to register a client
+- Needs a valid prekey to register a client which we can't generate at the moment
