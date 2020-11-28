@@ -35,55 +35,43 @@
 #### Helpful requests
 - GET /await: Creates a websocket connection
   - Might be useful to receive new messages
+  - Probably only for future use
 - GET /notifications: Fetch notifications
-  - Might be useful to receive new messages
-
-## Programmed
-- Used the last-notification response that kai got
-- Need to use /notifications
-- With the keys I got from the tests I only select notifications that are messages
-- Decrypting all notifications gives an error: DuplicateMessage
-  - Can't decrypt the same message twice
-  - Need to use since to get only new notifications
-- Added the ?client= specification to the url to only get notifications for the own client
-- Stored the time of the notification in a timestamp and compared it with the timestamp of the last notification
-  - Notification is old -> ignore
-  - Notification is new -> decrypt
-- Message doesn't get stored currently
+  - Requesting all notifications for the current user
+  - Has a limit of notifications that can be sent at once
+  - Contains a boolean that indicates if there are more notifications to get from the server
 
 ## Tests
-### Finding out what can be in the payload of a notification
-#### Keys and in which payload types they occur:
-- Type
-  - always
-- Client
-  - _user.client-add_
-  - _user.client-remove_
-- Data
-  - _conversation.otr-message-add_
-  - _conversation.member-join_
-  - _conversation.create_
-- From
-  - _conversation.otr-message-add_
-  - _conversation.member-join_
-  - _conversation.create_
-- Time
-  - _onversation.otr-message-add_
-  - _conversation.member-join_
-  - _conversation.create_
-- Conversation
-  - _conversation.otr-message-add_
-  - _conversation.member-join_
-  - _conversation.create_
-- Connection
-  - _user.connection_
-- User
-  - _user.connection_
-  - _user.activate_
-- Value
-  - _user.properties-set_
-- Key
-  - _user.properties-set_
+### Finding out what can be in the payload of a notification to filter for messages
+In each payload is a type, which can be used to identify the event of the notification
+#### Types with the keys they contain
+- user.client-add
+  - client
+- user.client-remove
+  - client
+- user.properties-set
+  - value
+  - key
+- user.connection
+  - connection
+  - user
+- user.activate
+  - user
+- conversation.otr-message-add
+  - data
+  - from
+  - time
+  - conversation
+- conversation.member-join
+  - data
+  - from
+  - time
+  - conversation
+- conversation.create
+  - data
+  - from
+  - time
+  - conversation
 
 #### Important payloads
 - user.connection
@@ -95,6 +83,19 @@
   - Normal message
 
 ### Find out how to use ?since= in notification requests
+
+## Programmed
+- Used the last-notification response that kai got
+- Need to use /notifications to get all notifications
+- With the keys I got from the tests, I only select notifications that are messages
+- Decrypting all notifications gives an error: DuplicateMessage
+  - Can't decrypt the same message twice
+  - Need to use since to get only new notifications and no duplicates
+- Added the ?client= specification to the url to only get notifications for the own client
+- Stored the time of the notification in a timestamp and compared it with the timestamp of the last notification
+  - Notification is old -> ignore
+  - Notification is new -> decrypt
+- Message doesn't get stored currently
 
 # Message encryption
 - Sending an unencrypted message results in a 999 error on the recipients end
