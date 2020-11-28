@@ -11,7 +11,7 @@ Commands that seem useful
 Since we only want to send messages in a single conversation, we only analyzed the second command
 
 #### Testing in Java
-- conversations/messages command
+- [conversations/messages command](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-Message-Tests#send-conversationscnvotrmessages)
 - Send /clients to receive all clientIDs
 
 ## Results
