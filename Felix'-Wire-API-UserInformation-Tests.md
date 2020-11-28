@@ -21,7 +21,7 @@
 #### Tests
 - Compare stored cookie with cookies from HTTP responses
 
-#### Commands
+#### List of commands that were analyzed
 - [GET /self](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-self-1)
 - [GET /clients](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-clients)
 - [GET /clients/{client}](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests#get-clientsclient-1)
