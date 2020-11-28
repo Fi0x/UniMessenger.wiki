@@ -19,7 +19,7 @@
   - They should only used to get new bearer tokens
 
 #### Tests in Java
-- Header
+- Header (not really useful information for us)
   - access-control-allow-credentials
   - access-control-expose-headers
   - connection
