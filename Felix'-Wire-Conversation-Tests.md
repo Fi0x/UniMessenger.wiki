@@ -48,8 +48,5 @@ Using out test account did not work correctly since the webiste does not use the
 - Sending only the "accept html" header results in a 401 code
 - Adding the bearer token results in the same response
 - Adding the accessCookie as header doesn't change the result
-- Changing the accept header results in a html response body as well
-  - Only HTML response body can be received
-- **Realized that I didn't send the bearer token in the previous requests**
-- Sending bearer token with text/html header returns 406
-- Sending application/json as accept header fixes the 406 error
+  - In [this](https://docs.wire.com/understand/api-client-perspective/authentication.html) documentation they say that the accessCookie is only used for getting a new bearer token
+- Removing the accessCookie again and sending application/json as accept header works
