@@ -8,9 +8,7 @@
 - [Cookie Testing Kai](https://github.com/Fi0x/SysAdmin/wiki/Kai-Coocie-Testing)
 
 #### Programming
-- [Login Request Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Login-Programming-Experience)
-- [Tokens Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Token-Programming-Experience)
-- [Verification Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Login-Verification-Programming-Experience)
+- [Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Login-Programming-Experience)
 
 ### Data storage
 #### Programming
