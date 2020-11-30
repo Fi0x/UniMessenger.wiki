@@ -84,11 +84,11 @@ Without the since parameter in the url, the notifications that are in the respon
   - The cryptobox can decrypt a message only once
   - With the since parameter this would not happen any more
 - To avoid duplicate messages, I stored the time of the received notification in a timestamp and compared it with the timestamp of the last notification. If the received notification is older than the last one, it will be ignored. This will be replaced with the since parameter for the url.
-- The decrypted messages need to be stored on the disk, because they can never be decrypted again. If the account is only temporary, this will not happen. For persistent accounts the message needst to be stored encrypted with a different method. Currently messages are not stored at all.
-- The stored messages need to be viewed when the user selects a chat. Currently this is not implemented and instead all messages get displayed when the notifications are received
+- The decrypted messages need to be stored on the disk, because they can never be decrypted again. If the account is only temporary, this should not happen. For persistent accounts the message needs to be stored and encrypted with a different method.
+- The stored messages can be viewed when the user selects a chat. He has the options to show only new messages or only ones he has seen already. With the already seen messages the user can select weather he wants to see all messages or only a specified amount.
 
 # Message encryption
 - Sending an unencrypted message results in a 999 error on the recipients end. This means that the message could not be decrypted
 - Sending an encrypted message results in a 204 error on the recipients end. This means that the device ID of the sender has changed. After deleting all stored data, removing all stored clients for our user and registering the client again, the message encryption works and the recipients receive the correct message
   - There are still stome errors on the Wire ios- and android-versions
-- Removing clients currently needs to be done via another client like the Wire web-version. Implementing a function to delete clients with our program might be difficult, because javas HTTPClient does not support the DELETE request
+- Removing clients currently needs to be done via another client like the Wire web-version. Implementing a function to delete clients with our program might be difficult, because Javas HTTPClient does not support the DELETE request
