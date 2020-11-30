@@ -1,0 +1,1 @@
+Receiving a ping is like a normal message
