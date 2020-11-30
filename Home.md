@@ -28,7 +28,7 @@
 - [User ID Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests)
 
 #### Programming
-- [Messages and EncryptionFelix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Message-Programming-Experience)
+- [Messages and Encryption Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Message-Programming-Experience)
 - [Cryptobox Kai](https://github.com/Fi0x/SysAdmin/wiki/Odyssee-of-getting-the-Cryptobox-working)
 
 ## Abstraction
