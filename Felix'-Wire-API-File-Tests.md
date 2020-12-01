@@ -10,6 +10,7 @@
 - [Wire lithium](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-File-Tests#wire-lithium-repository)
 
 #### Testing in Java
+- Checking the notification received when another client sends a file
 
 ## Results
 ### List of Operations
