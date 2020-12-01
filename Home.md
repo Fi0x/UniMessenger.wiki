@@ -26,6 +26,7 @@
 - [Notes Kai](https://github.com/Fi0x/SysAdmin/wiki/Notification-thoughts-Kai)
 - [Messages Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-Message-Tests)
 - [User ID Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-UserInformation-Tests)
+- [Files Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-File-Tests)
 
 #### Programming
 - [Messages and Encryption Felix](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-Message-Programming-Experience)
