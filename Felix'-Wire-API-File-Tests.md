@@ -25,9 +25,15 @@ The other classes we found and did not analyze yet are: AttachmentMessage, Audio
 Since the litium repository clones the xenon files, we started by analyzing the classes we found in xenon and searched for code that calls these classes. We found out the following about these classes:
 - **AudioPreview** implements IGeneric
 - **FileAssetPreview** implements IGeneric
+  - Is always created and sent before FileAsset
+  - Is sent as a normal message
 - **VideoPreview** implements IGeneric
 - **AudioAsset** implements IGeneric and IAsset
 - **FileAsset** implements IGeneric and IAsset
+  - Only the first two constructors are used, the one that contains an asset key is never called.
+  - FileAssetPreview is always created and sent to the user before
+  - This is uploaded to the server and then the assetKey and assetToken are set
+  - The last step is to send a message with this as content to the recipient
 - **Picture** implements IGeneric and IAsset
 - **VideoAsset** implements IGeneric and IAsset
 
