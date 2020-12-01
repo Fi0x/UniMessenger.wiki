@@ -1,0 +1,34 @@
+# Goal
+**Finding out how to send and receive files in Wire**
+
+# Procedure
+## Analysis of the Wire API
+#### Getting information from the [List of Operations](https://staging-nginz-https.zinfra.io/swagger-ui/)
+
+#### Analyzing the Wire repositories on GitHub
+- [Wire xenon](https://github.com/wireapp/xenon)
+- [Wire lithium](https://github.com/wireapp/lithium)
+
+#### Testing in Java
+
+## Results
+### List of Operations
+Since there are no special HTTP requests to get files, audio messages, videos or pictures, the website could not help us.
+
+### Analyzing the wire repositories
+#### Wire xenon ([repository](https://github.com/wireapp/xenon))
+This repository provided some useful classes that are also added in lithium. The classes we thought might be important are: AudioPreview, FileAssetPreview, VideoPreview, AudioAsset, FileAsset, Picture, VideoAsset. These classes all implement the Igeneric interface and the four classes that are not called Preview additionally implement the IAsset interface. More information about these classes will be in the litium analysis.
+
+The other classes we found and did not analyze yet are: AttachmentMessage, AudioMessage, ImageMessage, VideoMessage. These classes implement the MessageAssetBase.
+
+#### Wire lithium ([repository](https://github.com/wireapp/lithium))
+Since the litium repository clones the xenon files, we started by analyzing the classes we found in xenon and searched for code that calls these classes. We found out the following about these classes:
+- **AudioPreview** implements IGeneric
+- **FileAssetPreview** implements IGeneric
+- **VideoPreview** implements IGeneric
+- **AudioAsset** implements IGeneric and IAsset
+- **FileAsset** implements IGeneric and IAsset
+- **Picture** implements IGeneric and IAsset
+- **VideoAsset** implements IGeneric and IAsset
+
+### Tests in Java
