@@ -39,3 +39,5 @@ Since the litium repository clones the xenon files, we started by analyzing the 
 - **VideoAsset** implements IGeneric and IAsset
 
 ### Tests in Java
+#### Reading the notification received by a sent file
+To find out how a notification that contains a file looks like, we added an option to print the HTTP response of the GET /notifications/last request. After sending the first file while having the client running, we received the message from the client that we were pinged, which means, that we need to rework our ping receive.
