@@ -6,8 +6,8 @@
 #### Getting information from the [List of Operations](https://staging-nginz-https.zinfra.io/swagger-ui/)
 
 #### Analyzing the Wire repositories on GitHub
-- [Wire xenon](https://github.com/wireapp/xenon)
-- [Wire lithium](https://github.com/wireapp/lithium)
+- [Wire xenon](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-File-Tests#wire-xenon-repository)
+- [Wire lithium](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-File-Tests#wire-lithium-repository)
 
 #### Testing in Java
 
