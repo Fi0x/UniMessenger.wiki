@@ -19,4 +19,5 @@ To build our project properly, we require several plugins to be executed during 
 - **cryptobox:** Required to decrypt and encrypt every message we receive or send
 
 # Problems
-Using maven disables us to test the program without installing all the dependencies that maven provides.
+- Using maven disables us to test the program without installing all the dependencies that maven provides
+- If we need to add a new dependency or another repository, we have to change it in the maven file, which can be tricky sometimes, because not everything you need is added in the same way, like for example the proto file we use
