@@ -40,3 +40,4 @@ Since the litium repository clones the xenon files, we started by analyzing the 
 
 ### Tests in Java
 #### Reading the notification received by a sent file
+By analyzing the HTTP response, we found out, that the body contains the exact same information as a ping and text message do. This happens because the entire generic message gets encrypted and therefor it is not possible to know what type of a message you received until you decrypt it.
