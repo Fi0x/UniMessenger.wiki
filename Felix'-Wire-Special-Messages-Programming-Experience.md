@@ -1,3 +1,5 @@
+The messages our client can receive are sorted after the type they are. Text messages are returned as texts and stored in a file, Pings alert the user and assets should be handled accordingly to their type. For a full list of message types we receive, check out [this list](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-File-Tests#reading-the-notification-received-by-a-sent-file)
+
 # Ping
 ## Receiving
 ### Tests
