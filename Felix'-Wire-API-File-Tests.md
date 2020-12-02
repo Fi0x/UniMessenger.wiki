@@ -86,8 +86,8 @@ Receiving a Gif takes two notifications, the first is a text notification, the s
     - width
     - height
 - **uploaded**
-  - otr_key
-  - sha256
-  - asset_id
+  - **otr_key**
+  - **sha256**
+  - **asset_id**
 - expects_read_confirmation
 - legal_hold_status
