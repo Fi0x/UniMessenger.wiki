@@ -68,23 +68,17 @@ We tested the following booleans as well, but they were always false: Availabili
 Receiving a Gif takes two notifications, the first is a text notification, the second contains an asset. Voice calls and video calls create one notification for starting and one for ending the call. When the chat partner receives a message, he sends two "confirmation" messages back. The deleted notification is for deleting a picture, document, PNG, video or Gif. The edited boolean is for editing a text message. Some message types are always sent two or three times, like documents. This can be explained by looking at the lithium code, which seems to send a preview first, and after that the real file.
 
 #### Asset content of the first file-message
-- original
-  - mime_type
-  - size
+- **original**
+  - **mime_type**
+  - **size**
   - **name**
-  - image
-    - width
-    - height
+  - **image**
+    - **width**
+    - **height**
 - expects_read_confirmation
 - legal_hold_status
 
 #### Asset content of the second file-message
-- original
-  - mime_type
-  - size
-  - image
-    - width
-    - height
 - **uploaded**
   - **otr_key**
   - **sha256**
