@@ -42,27 +42,27 @@ Since the litium repository clones the xenon files, we started by analyzing the 
 #### Reading the notification received by a sent file
 By analyzing the HTTP response, we found out, that the body contains the exact same information as a ping and text message do. This happens because the entire generic message gets encrypted and therefor it is not possible to know what type of a message you received until you decrypt it.
 
-With this knowledge, we added a print right after the decryption of the message that shows us some more information about the decrypted generic message.
-We printed the following booleans for multiple types of potential messages we tested and wrote down which boolean is set for which type of message.
-- Asset: **Picture**, **Document (twice)**, **PNG (twice)**, **Video (three times)**, **Gif (second)**
+With this knowledge, we added a print right after the decryption of the message that shows us some more information about the decrypted generic message. The following table shows the booleans we tested and the message types they are active with
+- Asset: **Picture**, **Document (twice)**, **PNG (twice)**, **Video (three times)**, **Gif (second)**, **Voice message (twice)**
 - Text: **Normal text**, **Gif (first)**, **Link**, **Emoji**, **@person**
 - Knock: **Ping**
-- Availability
-- Button Action
-- Button Convirmation
 - Calling: **Voice call**, **Voice call ended**, **Video call**, **Video call ended**
-- Cleared
-- Client Action
-- Composite
-- Confirmation
+- Confirmation: **Chat partner received message (twice)**
 - Deleted: **Picture deleted**, **Document deleted**, **PNG deleted**, **Video deleted**, **Gif deleted**
 - Edited: **Edited text**
 - Ephemeral: **Timed text**
+- Location: **Location**
+We tested the following booleans as well, but they were always false
+- Availability
+- Button Action
+- Button Convirmation
+- Cleared
+- Client Action
+- Composite
 - External
 - Hidden
 - Image
 - Read
-- Location
 - Reaction
 
-As you can see, there are always two messages if a document or PNG is received.
+As you can see, there are sometimes two messages at once. By looking at the lithium code it seems like there is a preview that is sent first, and after that the real file gets sent.
