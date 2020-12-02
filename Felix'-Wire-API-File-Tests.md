@@ -47,7 +47,7 @@ With this knowledge, we added a print right after the decryption of the message 
 |-|-|-|-|-|-|-|-|-|-|
 | Normal text | ❌      | ✔️  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | Picture     | ✔️      | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
-| Document    | ✔️✔️   | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
+| Document    | ✔️      | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | PNG         | ✔️✔️   | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | Video       | ✔️✔️✔️ | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | Gif         | ✔️      | ✔️  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
