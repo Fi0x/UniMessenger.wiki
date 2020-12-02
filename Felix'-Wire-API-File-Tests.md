@@ -45,7 +45,7 @@ By analyzing the HTTP response, we found out, that the body contains the exact s
 With this knowledge, we added a print right after the decryption of the message that shows us some more information about the decrypted generic message.
 We printed the following booleans for multiple types of potential messages we tested and wrote down which boolean is set for which type of message.
 - Asset: **Picture**, **Document (twice)**, **PNG (twice)**, **Video (three times)**, **Gif (second)**
-- Text: **Normal text**, **Gif (first)**
+- Text: **Normal text**, **Gif (first)**, **Link**, **Emoji**, **@person**
 - Knock: **Ping**
 - Availability
 - Button Action
@@ -54,7 +54,7 @@ We printed the following booleans for multiple types of potential messages we te
 - Cleared
 - Client Action
 - Composite
-- Convirmation
+- Confirmation
 - Deleted: **Picture deleted**, **Document deleted**, **PNG deleted**, **Video deleted**, **Gif deleted**
 - Edited: **Edited text**
 - Ephemeral: **Timed text**
