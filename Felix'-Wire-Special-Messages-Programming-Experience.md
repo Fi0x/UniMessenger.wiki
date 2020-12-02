@@ -22,3 +22,12 @@ While analyzing the wire-xenon repository on GitHub I found a class that is call
 Because we already implemented message sending and encrypting, it is pretty easy to add the Wire Ping. For the user we added an option to Ping in a chat. This calls the normal message send method, but hands over a generic ping message instead of a text message. This ping message has a knock variable that is set, which shows other clients that this is a ping and not a message. The generated Ping message is handed over to the MessageSender class where it is sent to all clients.
 
 # Files
+## Tests and Results
+While we analyzed the notification we received at the client when sending a file from another application, we realized that we had to use generic messages. Before using generic messages we could only distinguish between messages with text and ones without. Since we only used text messages and pings at that time, this was no problem. But a file message has the same "text" as a ping message, which makes it impossible for us to determine if the received message is a ping or something else. Therefor we changed added the generic messages and class-templates for ping, text and file messages.
+
+More information about the tests can be found [here](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-File-Tests)
+
+## Implementation
+### Sending
+
+### Receiving
