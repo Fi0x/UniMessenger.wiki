@@ -1,28 +1,26 @@
-# Goal
-**Finding out how to send and receive files in Wire**
+**The goal of these test is finding out how to send and receive files in Wire**
 
-# Procedure
-## Analysis of the Wire API
-#### Getting information from the [List of Operations](https://staging-nginz-https.zinfra.io/swagger-ui/)
+# Analysis of the Wire API
+### Getting information from the [List of Operations](https://staging-nginz-https.zinfra.io/swagger-ui/)
 
-#### Analyzing the Wire repositories on GitHub
+### Analyzing the Wire repositories on GitHub
 - [Wire xenon](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-File-Tests#wire-xenon-repository)
 - [Wire lithium](https://github.com/Fi0x/SysAdmin/wiki/Felix'-Wire-API-File-Tests#wire-lithium-repository)
 
-#### Testing in Java
+### Testing in Java
 - Checking the notification received when another client sends a file
 
-## Results
-### List of Operations
+# Results
+## List of Operations
 Since there are no special HTTP requests to get files, audio messages, videos or pictures, the website could not help us.
 
-### Analyzing the wire repositories
-#### Wire xenon ([repository](https://github.com/wireapp/xenon))
+## Analyzing the wire repositories
+### Wire xenon ([repository](https://github.com/wireapp/xenon))
 This repository provided some useful classes that are also added in lithium. The classes we thought might be important are: AudioPreview, FileAssetPreview, VideoPreview, AudioAsset, FileAsset, Picture, VideoAsset. These classes all implement the Igeneric interface and the four classes that are not called Preview additionally implement the IAsset interface. More information about these classes will be in the litium analysis.
 
 The other classes we found and did not analyze yet are: AttachmentMessage, AudioMessage, ImageMessage, VideoMessage. These classes implement the MessageAssetBase.
 
-#### Wire lithium ([repository](https://github.com/wireapp/lithium))
+### Wire lithium ([repository](https://github.com/wireapp/lithium))
 Since the litium repository clones the xenon files, we started by analyzing the classes we found in xenon and searched for code that calls these classes. We found out the following about these classes:
 - **AudioPreview** implements IGeneric
 - **FileAssetPreview** implements IGeneric
@@ -38,8 +36,8 @@ Since the litium repository clones the xenon files, we started by analyzing the 
 - **Picture** implements IGeneric and IAsset
 - **VideoAsset** implements IGeneric and IAsset
 
-### Tests in Java
-#### Reading the notification received by a sent file
+## Tests in Java
+### Reading the notification received by a sent file
 By analyzing the HTTP response, we found out, that the body contains the exact same information as a ping and text message do. This happens because the entire generic message gets encrypted and therefor it is not possible to know what type of a message you received until you decrypt it.
 
 With this knowledge, we added a print right after the decryption of the message that shows us some more information about the decrypted generic message. The following table shows the booleans we tested and the message types they are active with
@@ -87,3 +85,16 @@ Receiving a Gif takes two notifications, the first is a text notification, the s
 - legal_hold_status
 
 The "original" and "uploaded" variables are contained in all other messages that contain the asset key. This means that they are not useful to determine weather the received message is a file or something else. But the variables "expects_read_confirmation" and "legal_hold_status" are only contained in both file messages and both PNG-messages. This leads to the conclusion that the PNGs we sent were handled as files, since the only difference between them and the file messages is the mime_type. There is also a difference between a video that was recorded on the phone and a video that was uploaded on a pc. The video from the phone creates three messages as shown in the table above, but the video from the pc only creates two messages that have the layout of a file-message. The video to test this took a while to upload, so there was a delay between the first and second message, which matches the time the upload took. Therefor we can assume that the second message with the "uploaded" key is only sent after the file was uploaded successfully.
+
+### Trying to send a file
+To send a file, we need to put the file into a generic message, encrypt the generic message and then send the encrypted data. After analyzing lithium, we decided to use the FileAsset and FileAssetPreview classes from that repository. This way we make no redundant work and reduce the risk of mistakes.
+
+#### Using FileAsset from lithium
+The FileAsset class from lithium has multiple constructors, which we modified slightly to fit our needs. After creating a FileAsset, we need to call the createGenericMsg method, to transform the FileAsset into a generic message which can then be handled like any other message we send. The problem in transforming to a generic message is, that the generic message requires the following fields to be filled.
+- **assetKey**: needs to be set manually
+- **assetTokken**: needs to be set manually
+- **otrKey**: randomly generated
+- **sha256**: generated with the encBytes that are generated automatically
+- **file**: provided in the constructor parameters
+- **mimeType**: provided in the constructor parameters
+- **UUID**: provided in the constructor parameters
