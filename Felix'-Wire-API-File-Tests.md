@@ -12,7 +12,7 @@
 
 # Results
 ## List of Operations
-Since there are no special HTTP requests to get files, audio messages, videos or pictures, the website could not help us.
+Since there are no special HTTP requests to get files, audio messages, videos or pictures, the website was not helpful at the beginning. But after analyzing file transport on other repositories and testing it out on our client, we realized that a file needs to be uploaded before a link to it can be sent to the recipient. With this knowledge we found the /assets/v3 POST request that uploads an asset, which is exactly what we want.
 
 ## Analyzing the wire repositories
 ### Wire xenon ([repository](https://github.com/wireapp/xenon))
@@ -104,4 +104,4 @@ For the first message we did not know what to set the assetKey, assetToken and m
 #### Using FileAsset and FileAssetPreview from lithium
 Because sending a FileAsset on its own did not work, we added a second message containing a FileAssetPreview that we sent just before the actual message.  The constructor of the FileAssetPreview requires a name instead of a whole file and a size parameter in addition to the parameters the FileAsset constructor uses. After providing these values and sending both messages, we had a success. The file was recognized by the web-app, but could not be downloaded. To fix this, we tried setting the mimeType manually, but that did not help.
 
-After analyzing the lithium code again, we found out, that they first send the preview and before they send the real message, they upload the asset.
+After analyzing the lithium code again, we found out, that they first send the preview and before they send the real message, they upload the asset. To upload the asset we tested the /assets/v3 POST request from the wire API list of operations.
