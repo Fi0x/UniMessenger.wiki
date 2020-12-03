@@ -92,9 +92,14 @@ To send a file, we need to put the file into a generic message, encrypt the gene
 #### Using FileAsset from lithium
 The FileAsset class from lithium has multiple constructors, which we modified slightly to fit our needs. After creating a FileAsset, we need to call the createGenericMsg method, to transform the FileAsset into a generic message which can then be handled like any other message we send. The problem in transforming to a generic message is, that the generic message requires the following fields to be filled.
 - **assetKey**: needs to be set manually
-- **assetTokken**: needs to be set manually
+- **assetToken**: needs to be set manually
 - **otrKey**: randomly generated
 - **sha256**: generated with the encBytes that are generated automatically
 - **file**: provided in the constructor parameters
 - **mimeType**: provided in the constructor parameters
 - **UUID**: provided in the constructor parameters
+
+For the first message we did not know what to set the assetKey, assetToken and mimeType to. So we provided an empty String for the mimeType and did not set the assetKey and assetToken. This lead to an error which we fixed by putting a random String to the assetKey and assetToken. After sending a message with these values, we got a message, but it was not recognized correctly. That led us to belief that we had to send a FileAssetPreview first.
+
+#### Using FileAsset and FileAssetPreview from lithium
+Because sending a FileAsset on its own did not work, we added a second message containing a FileAssetPreview that we sent just before the actual message.  The constructor of the FileAssetPreview requires a name instead of a whole file and a size parameter in addition to the parameters the FileAsset constructor uses. After providing these values and sending both messages, we had a success. The file was recognized by the web-app, but could not be downloaded. To fix this, we tried setting the mimeType manually, but that did not help.
