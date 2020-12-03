@@ -29,6 +29,7 @@ More information about the tests can be found [here](https://github.com/Fi0x/Sys
 
 ## Implementation
 ### Sending
+To send a file, we use the FileAsset class from wire lithium, wich requires a file and a mime-type. Since the user selects the file, it is easy to provide it to the class, and the mime-type on the other hand can be gained from the file with default java methods. The FileAsset gets created as generic message, which is exactly what we require to send a message. Therefor we can first create a FileAsset and then send it like any other message.
 
 ### Receiving
 To receive a file, we first need to know that the message contains a file. To filter for such a case, we added an if statement that checks if the message hast the "asset" boolean set. Everything that passes this filter contains a file. Weather it is a picture, voice-message, video, gif or other document we do not know at this point.
