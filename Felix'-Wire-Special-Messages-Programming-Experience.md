@@ -29,7 +29,11 @@ More information about the tests can be found [here](https://github.com/Fi0x/Sys
 
 ## Implementation
 ### Sending
-To send a file, we use the FileAsset class from wire lithium, wich requires a file and a mime-type. Since the user selects the file, it is easy to provide it to the class, and the mime-type on the other hand can be gained from the file with default java methods. The FileAsset gets created as generic message, which is exactly what we require to send a message. Therefor we can first create a FileAsset and then send it like any other message.
+#### Message to recipient
+To send a file, we use the FileAsset and FileAssetPreview classes from wire lithium, wich require a file, a UUID and a mime-type. Since the user selects the file, it is easy to provide it to the classes, and the mime-type on the other hand can be gained from the file with default java methods. The UUID needs to be the same for both classes, which is why we create it before creating the assets. Both classes get created as generic messages, which we can send to the recipient. This is why we can send the FileAssetPreview right after we created it, but to send the FileAsset-message, we need to add an assetKey and assetToken that link the message to the uploaded file. That is why we need to upload the file before we can send the second message.
+
+#### Asset Upload
+Since the messages related to the file contain no files, we need to upload the file and then send a link to the file via a FileAsset message. The upload of the file requires an additional HTTP POST request which contains the actual file. After a successful upload a response is received which contains the assetKey that can then be used to send the second message to the recipient.
 
 ### Receiving
 #### Filtering for file-messages
