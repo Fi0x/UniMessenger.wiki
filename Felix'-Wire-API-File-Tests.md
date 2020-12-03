@@ -45,13 +45,13 @@ By analyzing the HTTP response, we found out, that the body contains the exact s
 With this knowledge, we added a print right after the decryption of the message that shows us some more information about the decrypted generic message. The following table shows the booleans we tested and the message types they are active with
 | Sent        | Asset   | Text | Knock | Calling | Confirmation | Deleted | Edited | Ephemeral | Location |
 |-|-|-|-|-|-|-|-|-|-|
-| Normal text | ❌      | ✔️  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | Picture     | ✔️      | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | Document    | ✔️      | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | PNG         | ✔️✔️   | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | Video       | ✔️✔️✔️ | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
-| Gif         | ✔️      | ✔️  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | Voice msg   | ✔️✔️   | ❌  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
+| Gif         | ✔️      | ✔️  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
+| Normal text | ❌      | ✔️  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | Link        | ❌      | ✔️  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | Emoji       | ❌      | ✔️  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
 | @person     | ❌      | ✔️  | ❌    | ❌     | ❌           | ❌     | ❌     | ❌       | ❌       |
