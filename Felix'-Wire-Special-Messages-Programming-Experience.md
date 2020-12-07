@@ -38,3 +38,21 @@ Since the messages related to the file contain no files, we need to upload the f
 ### Receiving
 #### Filtering for file-messages
 To receive a file, we first need to know that the message contains a file. To filter for such a case, we added an if statement that checks if the message hast the "asset" boolean set. Everything that passes this filter contains a file. Weather it is a picture, voice-message, video, gif or other document we do not know at this point. To filter for only file messages, we need to look into the "asset" value, which contains two keys that only appear on file messages: the "expects_read_confirmation" and "legal_hold_status" key. If we find a message with an asset that contains these keys, we know that the message is a file-message.
+
+# Temporary Messages
+## Tests and Results
+Since we already implemented the Wire messages with the use of generic messages, and analyzed the generic message types we received from the server, we found out, that the temporary messages from wire correspond to the ephemeral generic messages. For more information about our analysis visit [this wiki page](https://github.com/Fi0x/UniMessenger/wiki/Felix'-Wire-API-File-Tests#reading-the-notification-received-by-a-sent-file)
+
+## Implementation
+### Sending
+Sending a temporary message is pretty similar to sending a normal text message. The only difference is the generic message type, which is "ephemeral" for temporary messages. To create such a generic message, we added a new method that acts like the normal text-message-sender method we already have. In this new method we changed the generic message type we create to an ephemeral message. This message type requires the same information as the normal text message with the addition of a variable to set the time it expires. After creating this new generic message we send it to the server like any other message.
+
+### Receiving
+While implementing the file messages, we changed the way received messages are handled. This enables us to find out which generic message type a message has and act accordingly to it. We already built a switch that sorts received messages into all categories we found in [this](https://github.com/Fi0x/UniMessenger/wiki/Felix'-Wire-API-File-Tests#reading-the-notification-received-by-a-sent-file) list. By using the "ephemeral" branch of that switch, we can decide what happens to received temporary messages.
+
+We decided that we would store and display temporary messages like any other text message. But since a temporary message should disappear after a specified time, we had to change our implementation of stored messages and how they get displayed.
+
+### Storage and Display
+Because we want to show temporary messages to the user, we need to store them when we receive them and load them when the user wants them to get displayed. The problem with our way of storing messages was that we used a custom class which has a sender, creationTime and text variable. Since temporary messages should only be displayed for a certain time, we had to add a new variable that stores the time at which the message should be deleted.
+
+To delete a message we have to wait until the user displays all messages. In the process of displaying messages we go through the list of messages for a specific conversation and check if a message is still valid. If the deletion timer has expired, the message is invalid and gets remove from the stored messages list.
